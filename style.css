@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    height: 100vh;
+}
+
+.image{
+    background-image: url(Assets/developer.png);
+    background-position: center;
+    background-size: cover;
+    min-height: 100%;
+    min-width: 100%;
+    padding: 50px 280px;
+    line-height: 74px;
+}
+
+.image p{
+    font-weight: 400;
+    font-size: 72px;
+    color: white;
+}
+
+.image span{
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.image h2{
+    font-weight: 400;
+    font-size: 62px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.text h2{
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-weight: 300;
+    font-size: 72px;
+    padding: 20px;
+}
+
+.text span{
+    font-weight: 400;
+    font-size: 96px;
+}
+
+.box-container{
+    display: flex;
+    width: 100%;
+    gap: 55px;
+    padding: 50px 125px;
+}
+
+.box{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+    transition: all;
+    transition: 0.3s ease-in-out;
+}
+
+.box:hover{
+    transform: scale(1.04);
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.box img{
+    width: 100%;
+}
+
+.info{
+    margin: 25px 20px;
+}
+
+.info p{
+    font-weight: 600;
+    font-size: 18px;
+    padding-bottom: 18px;
+}
+
+.info span{
+    font-size: 16px;
+    font-weight: 100;
+    color: #666;
+}
+
+.about-details{
+    display: flex;
+    width: 100%;
+    height: 300px;
+}
+
+.contact, .about{
+    width: 100%;
+    background-color: #515603;
+    padding: 40px 50px;
+    color: white;
+}
+
+.contact p, .about p{
+    font-size: 64px;
+    font-weight: 100;
+    padding-bottom: 15px;
+}
+
+.contact span, .about span{
+    font-size: 16px;
+}
+
+.about{
+    width: 100%;
+    background-color: #722300;
+}
+
+footer h6{
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+    font-weight: normal;
+}
+
